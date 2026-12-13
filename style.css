@@ -53,18 +53,23 @@ section, article { scroll-margin-top: 1.5rem; }
   font-style: italic;
   color: var(--muted);
 }
-.email {
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+.contact-links a {
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  margin-top: 16px;
   padding: 7px 14px;
   border: 1px solid #aaa;
   border-radius: 4px;
   font-size: .875rem;
   text-decoration: none;
 }
-.email:hover, .email:focus-visible {
+.contact-links a:hover, .contact-links a:focus-visible {
   background: #fff6ed;
   border-color: var(--hover);
 }
@@ -90,7 +95,7 @@ article + article { margin-top: 21px; }
   .profile { grid-template-columns: 32% minmax(0, 1fr); gap: 5%; }
   .portrait { width: 100%; }
   .profile p { margin-top: 10px; }
-  .email { padding-block: 11px; }
+  .contact-links a { padding-block: 11px; }
 }
 
 @media (max-width: 540px) {
@@ -102,6 +107,7 @@ article + article { margin-top: 21px; }
     margin-bottom: 24px;
   }
   .profile p { text-wrap: balance; }
+  .contact-links { justify-content: center; }
   .portrait { width: 148px; }
   section { margin-top: 28px; }
   article { line-height: 1.5; }
@@ -114,7 +120,7 @@ article + article { margin-top: 21px; }
 @media print {
   body { padding: 0; font-size: 10pt; }
   .profile { display: block; }
-  .portrait, .email { display: none; }
+  .portrait, .contact-links { display: none; }
   .profile p { margin-top: 4px; }
   section { margin-top: 18px; }
   h2, .note { break-after: avoid; }
